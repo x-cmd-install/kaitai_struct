@@ -49,12 +49,30 @@ x install kaitai_struct
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-06 | 0 | 2 | 3 | 0 | 3 | 7 |
-| 90d | 2026-09-06 | 0 | 4 | 3 | 0 | 5 | 7 |
-| last180d | 2026-06-08 | 0 | 8 | 3 | 1 | 15 | 10 |
-| 360d | 2025-12-10 | 0 | 12 | 3 | 9 | 35 | 31 |
-| last720d | 2024-12-15 | 0 | 12 | 3 | 33 | 56 | 64 |
+| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 0 | 2 | 3 | 0 | 3 | 0 |
+| 90d | 2026-09-07 | 0 | 4 | 3 | 0 | 5 | 0 |
+| last180d | 2026-06-09 | 0 | 8 | 3 | 1 | 15 | 0 |
+| 360d | 2025-12-11 | 0 | 12 | 3 | 9 | 35 | 0 |
+| last720d | 2024-12-16 | 0 | 12 | 3 | 33 | 56 | 64 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kaitai_struct) 上共有 **110** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.11` | ✅ latest |
+| Debian 14 | `0.11` | ✅ latest |
+| Debian 13 | `0.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.10` | ⚠️ outdated |
+| Arch | `0.11` | ✅ latest |
+| Homebrew | `0.11` | ✅ latest |
+| Nix unstable | `0.11` | ✅ latest |
+| Void | `0.11` | ✅ latest |
+| Alpine edge | `0.10` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.11` | ✅ latest |
 
 ## 改进这些数据
 
@@ -65,4 +83,4 @@ kaitai_struct 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:17:48Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:26:24Z._
