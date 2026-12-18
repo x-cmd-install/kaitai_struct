@@ -39,7 +39,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,754 · **Forks**: 215 · **Open issues**: 1,266 · **Contributors**: 17
+- **Stars**: 4,755 · **Forks**: 215 · **Open issues**: 1,266 · **Contributors**: 17
 
 ## Totals (cumulative)
 
@@ -49,12 +49,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-09-17 | 0 | 4 | 3 | 0 | 5 | 7 |
-| last180d | 2026-06-19 | 0 | 8 | 3 | 1 | 16 | 10 |
-| 360d | 2025-12-21 | 0 | 12 | 3 | 9 | 36 | 27 |
-| last720d | 2024-12-26 | 0 | 12 | 3 | 33 | 57 | 64 |
+| 30d | 2026-11-18 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 3 | 0 | 3 | 0 |
+| 90d | 2026-09-19 | 0 | 4 | 3 | 0 | 5 | 7 |
+| last180d | 2026-06-21 | 0 | 8 | 3 | 1 | 16 | 10 |
+| 360d | 2025-12-23 | 0 | 12 | 3 | 9 | 36 | 27 |
+| last720d | 2024-12-28 | 0 | 12 | 3 | 33 | 57 | 62 |
 
 ## Improve this data
 
@@ -65,4 +65,4 @@ Install metadata for kaitai_struct lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:12:14Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:00:29Z._
