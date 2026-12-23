@@ -39,22 +39,40 @@ x install kaitai_struct
 
 ## 流行度
 
-- **Star**: 4,757 · **Fork**: 216 · **开放 issue**: 1,266 · **贡献者**: 17
+- **Star**: 4,757 · **Fork**: 216 · **开放 issue**: 1,272 · **贡献者**: 17
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 22 · **开放 PR**: 8 · **已关闭 issue**: 740 · **开放 issue**: 526 · **提交数**: 1057
+- **发布数**: 0 · **已合并 PR**: 22 · **开放 PR**: 8 · **已关闭 issue**: 740 · **开放 issue**: 532 · **提交数**: 1057
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 3 | 0 | 3 | 0 |
-| 90d | 2026-09-23 | 0 | 3 | 3 | 0 | 5 | 7 |
-| last180d | 2026-06-25 | 0 | 8 | 3 | 1 | 16 | 10 |
-| 360d | 2025-12-27 | 0 | 12 | 3 | 9 | 35 | 26 |
-| last720d | 2025-01-01 | 0 | 12 | 3 | 33 | 57 | 60 |
+| 30d | 2026-11-23 | 0 | 0 | 1 | 0 | 7 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 3 | 0 | 9 | 0 |
+| 90d | 2026-09-24 | 0 | 3 | 3 | 0 | 11 | 7 |
+| last180d | 2026-06-26 | 0 | 8 | 3 | 1 | 22 | 10 |
+| 360d | 2025-12-28 | 0 | 12 | 3 | 9 | 41 | 26 |
+| last720d | 2025-01-02 | 0 | 12 | 3 | 33 | 63 | 60 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kaitai_struct) 上共有 **110** 个发行版报告此项目。**42** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.11` | ✅ latest |
+| Debian 14 | `0.11` | ✅ latest |
+| Debian 13 | `0.10` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.11` | ✅ latest |
+| Ubuntu 24.04 LTS | `0.10` | ⚠️ outdated |
+| Arch | `0.11` | ✅ latest |
+| Homebrew | `0.11` | ✅ latest |
+| Nix unstable | `0.11` | ✅ latest |
+| Void | `0.10` | ⚠️ outdated |
+| Alpine edge | `0.10` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.11` | ✅ latest |
 
 ## 改进这些数据
 
@@ -65,4 +83,4 @@ kaitai_struct 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:58:35Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:39:00Z._
