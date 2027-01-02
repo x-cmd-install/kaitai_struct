@@ -63,18 +63,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: aur
-  srcname: kaitai-struct-compiler
-  binname: kaitai-struct-compiler
-  visiblename: kaitai-struct-compiler
-  version: "0.11"
-  origversion: 0.11-1
-  status: newest
-  summary: 'Kaitai Struct Compiler: Compiler for the Kaitai declarative binary format parsing language'
-  maintainers:
-    - jake@aur
-  licenses:
-    - GPL3
 - repo: alpine_3_20
   subrepo: community
   srcname: py3-kaitaistruct
@@ -179,6 +167,18 @@
     - michal@polanski.me
   licenses:
     - MIT
+- repo: aur
+  srcname: ruby-kaitai-struct
+  binname: ruby-kaitai-struct
+  visiblename: ruby-kaitai-struct
+  version: "0.11"
+  origversion: 0.11-1
+  status: newest
+  summary: 'Kaitai Struct: runtime library for Ruby'
+  maintainers:
+    - sasha0552@aur
+  licenses:
+    - MIT
 - repo: alpine_3_24
   subrepo: community
   srcname: py3-kaitaistruct
@@ -192,19 +192,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: python312Packages.kaitaistruct
-  visiblename: python3.12-kaitaistruct
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: 'Kaitai Struct: runtime library for Python'
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
 - repo: alpine_3_25
   subrepo: community
   srcname: py3-kaitaistruct
@@ -237,7 +224,7 @@
   binname: py3-kaitaistruct
   visiblename: py3-kaitaistruct
   version: "0.10"
-  origversion: 0.10-r5
+  origversion: 0.10-r6
   status: outdated
   summary: Kaitai Struct API for Python
   maintainers:
@@ -250,7 +237,7 @@
   binname: py3-kaitaistruct-pyc
   visiblename: py3-kaitaistruct-pyc
   version: "0.10"
-  origversion: 0.10-r5
+  origversion: 0.10-r6
   status: outdated
   summary: Precompiled Python bytecode for py3-kaitaistruct
   maintainers:
@@ -272,13 +259,6 @@
     - MIT
   categories:
     - Development/Python
-- repo: homebrew
-  srcname: kaitai-struct-compiler
-  visiblename: kaitai-struct-compiler
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: Compiler for generating binary data parsers
 - repo: altsisyphus
   srcname: python3-module-kaitaistruct
   binnames:
@@ -340,30 +320,17 @@
   licenses:
     - MIT
 - repo: aur
-  srcname: ruby-kaitai-struct
-  binname: ruby-kaitai-struct
-  visiblename: ruby-kaitai-struct
+  srcname: kaitai-struct-compiler
+  binname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
   version: "0.11"
   origversion: 0.11-1
   status: newest
-  summary: 'Kaitai Struct: runtime library for Ruby'
+  summary: 'Kaitai Struct Compiler: Compiler for the Kaitai declarative binary format parsing language'
   maintainers:
-    - sasha0552@aur
+    - jake@aur
   licenses:
-    - MIT
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: python-kaitaistruct
-  binnames:
-    - python3-kaitaistruct
-  visiblename: python-kaitaistruct
-  version: "0.10"
-  origversion: 0.10-1
-  status: outdated
-  maintainers:
-    - bblough@debian.org
-  categories:
-    - misc
+    - GPL3
 - repo: aur
   srcname: kaitai-struct-visualizer
   binname: kaitai-struct-visualizer
@@ -515,17 +482,6 @@
     - shaun@freebsd.org
   categories:
     - devel
-- repo: nix_stable_25_05
-  srcname: kaitai-struct-compiler
-  visiblename: kaitai-struct-compiler
-  version: "0.10"
-  origversion: null
-  status: outdated
-  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
-  maintainers:
-    - consulting@qube.email
-  licenses:
-    - GPL-3.0-only
 - repo: gentoo
   srcname: dev-python/kaitaistruct
   visiblename: dev-python/kaitaistruct
@@ -539,6 +495,13 @@
     - MIT
   categories:
     - dev-python
+- repo: homebrew
+  srcname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: Compiler for generating binary data parsers
 - repo: kali_rolling
   subrepo: main
   srcname: python-kaitaistruct
@@ -710,17 +673,6 @@
   licenses:
     - MIT
 - repo: nix_stable_24_05
-  srcname: kaitai-struct-compiler
-  visiblename: kaitai-struct-compiler
-  version: "0.10"
-  origversion: null
-  status: outdated
-  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
-  maintainers:
-    - consulting@qube.email
-  licenses:
-    - GPL-3.0-only
-- repo: nix_stable_24_05
   srcname: python311Packages.kaitaistruct
   visiblename: python3.11-kaitaistruct
   version: "0.10"
@@ -746,7 +698,7 @@
     - MIT
   categories:
     - python312Packages
-- repo: nix_stable_24_11
+- repo: nix_stable_24_05
   srcname: kaitai-struct-compiler
   visiblename: kaitai-struct-compiler
   version: "0.10"
@@ -757,6 +709,19 @@
     - consulting@qube.email
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: python312Packages.kaitaistruct
+  visiblename: python3.12-kaitaistruct
+  version: "0.10"
+  origversion: null
+  status: outdated
+  summary: 'Kaitai Struct: runtime library for Python'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
 - repo: nix_stable_24_11
   srcname: python311Packages.kaitaistruct
   visiblename: python3.11-kaitaistruct
@@ -771,18 +736,16 @@
   categories:
     - python311Packages
 - repo: nix_stable_24_11
-  srcname: python312Packages.kaitaistruct
-  visiblename: python3.12-kaitaistruct
+  srcname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
   version: "0.10"
   origversion: null
   status: outdated
-  summary: 'Kaitai Struct: runtime library for Python'
+  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
   maintainers:
-    - fallback-mnt-nix@repology
+    - consulting@qube.email
   licenses:
-    - MIT
-  categories:
-    - python312Packages
+    - GPL-3.0-only
 - repo: nix_stable_25_05
   srcname: python313Packages.kaitaistruct
   visiblename: python3.13-kaitaistruct
@@ -802,6 +765,30 @@
   version: "0.10"
   origversion: null
   status: outdated
+  summary: 'Kaitai Struct: runtime library for Python'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
+- repo: nix_stable_25_05
+  srcname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
+  version: "0.10"
+  origversion: null
+  status: outdated
+  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
+  maintainers:
+    - consulting@qube.email
+  licenses:
+    - GPL-3.0-only
+- repo: nix_stable_25_11
+  srcname: python312Packages.kaitaistruct
+  visiblename: python3.12-kaitaistruct
+  version: "0.11"
+  origversion: null
+  status: newest
   summary: 'Kaitai Struct: runtime library for Python'
   maintainers:
     - fallback-mnt-nix@repology
@@ -834,19 +821,6 @@
   licenses:
     - GPL-3.0-only
 - repo: nix_stable_26_05
-  srcname: python313Packages.kaitaistruct
-  visiblename: kaitaistruct
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: 'Kaitai Struct: runtime library for Python'
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_stable_26_05
   srcname: kaitai-struct-compiler
   visiblename: kaitai-struct-compiler
   version: "0.11"
@@ -870,6 +844,32 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_stable_26_05
+  srcname: python313Packages.kaitaistruct
+  visiblename: kaitaistruct
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: 'Kaitai Struct: runtime library for Python'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.kaitaistruct
+  visiblename: kaitaistruct
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: 'Kaitai Struct: runtime library for Python'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
 - repo: nix_stable_26_11
   srcname: python314Packages.kaitaistruct
   visiblename: kaitaistruct
@@ -894,55 +894,6 @@
     - consulting@qube.email
   licenses:
     - GPL-3.0-only
-- repo: nix_stable_26_11
-  srcname: python313Packages.kaitaistruct
-  visiblename: kaitaistruct
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: 'Kaitai Struct: runtime library for Python'
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: nix_unstable
-  srcname: python313Packages.kaitaistruct
-  visiblename: kaitaistruct
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: 'Kaitai Struct: runtime library for Python'
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
-- repo: pkgsrc_2026_2
-  srcname: devel/py-kaitaistruct
-  binname: py313-kaitaistruct
-  visiblename: devel/py-kaitaistruct
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: Kaitai Struct declarative parser generator for binary data
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: nix_unstable
-  srcname: kaitai-struct-compiler
-  visiblename: kaitai-struct-compiler
-  version: "0.11"
-  origversion: null
-  status: newest
-  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
-  maintainers:
-    - consulting@qube.email
-  licenses:
-    - GPL-3.0-only
 - repo: nix_unstable
   srcname: python314Packages.kaitaistruct
   visiblename: kaitaistruct
@@ -956,6 +907,30 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_unstable
+  srcname: python315Packages.kaitaistruct
+  visiblename: kaitaistruct
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: 'Kaitai Struct: runtime library for Python'
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - python315Packages
+- repo: nix_unstable
+  srcname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: Compiler to generate binary data parsers in C++ / C# / Go / Java / JavaScript / Lua / Perl / PHP / Python / Ruby
+  maintainers:
+    - consulting@qube.email
+  licenses:
+    - GPL-3.0-only
 - repo: npackd_stable
   srcname: kaitai-struct
   binname: kaitai-struct
@@ -1100,6 +1075,31 @@
     - bblough@debian.org
   categories:
     - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: python-kaitaistruct
+  binnames:
+    - python3-kaitaistruct
+  visiblename: python-kaitaistruct
+  version: "0.10"
+  origversion: 0.10-1
+  status: outdated
+  maintainers:
+    - bblough@debian.org
+  categories:
+    - misc
+- repo: pkgsrc_2026_2
+  srcname: devel/py-kaitaistruct
+  binname: py313-kaitaistruct
+  visiblename: devel/py-kaitaistruct
+  version: "0.11"
+  origversion: null
+  status: newest
+  summary: Kaitai Struct declarative parser generator for binary data
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
 - repo: pkgsrc_2026_3
   srcname: devel/py-kaitaistruct
   binname: py313-kaitaistruct
@@ -1365,19 +1365,54 @@
     - bblough@debian.org
   categories:
     - universe/misc
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: python3-kaitaistruct
-  binname: python3-kaitaistruct
-  visiblename: python3-kaitaistruct
-  version: "0.10"
-  origversion: "0.10_5"
-  status: outdated
-  summary: Kaitai Struct API for Python
+- repo: vaur
+  srcname: kaitai-struct-compiler
+  binname: kaitai-struct-compiler
+  visiblename: kaitai-struct-compiler
+  version: "0.11"
+  origversion: 0.11-1
+  status: newest
+  summary: 'Kaitai Struct Compiler: Compiler for the Kaitai declarative binary format parsing language'
   maintainers:
-    - orphan@voidlinux.org
+    - jake@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: kaitai-struct-visualizer
+  binname: kaitai-struct-visualizer
+  visiblename: kaitai-struct-visualizer
+  version: "0.11"
+  origversion: 0.11-1
+  status: newest
+  summary: Advanced hex viewer and binary structure exploration tool (visualizer) using Kaitai Struct ksy files
+  maintainers:
+    - jake@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: ruby-kaitai-struct
+  binname: ruby-kaitai-struct
+  visiblename: ruby-kaitai-struct
+  version: "0.11"
+  origversion: 0.11-1
+  status: newest
+  summary: 'Kaitai Struct: runtime library for Ruby'
+  maintainers:
+    - sasha0552@aur
   licenses:
     - MIT
+- repo: vaur
+  srcname: kaitai-struct-compiler-git
+  binname: kaitai-struct-compiler-git
+  visiblename: kaitai-struct-compiler-git
+  version: 0.11.r73.g02c287f
+  origversion: 0.11.r73.g02c287f-1
+  status: rolling
+  summary: Compiler for the Kaitai declarative binary format parsing language.
+  maintainers:
+    - drygdryg@aur
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: kaitai-struct-compiler
@@ -1391,3 +1426,16 @@
     - abc@pompel.me
   licenses:
     - GPL-3.0-or-later
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: python3-kaitaistruct
+  binname: python3-kaitaistruct
+  visiblename: python3-kaitaistruct
+  version: "0.10"
+  origversion: "0.10_5"
+  status: outdated
+  summary: Kaitai Struct API for Python
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - MIT
